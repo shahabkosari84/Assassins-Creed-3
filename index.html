@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assassin's Creed III | نسخه سه‌بعدی</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;800&family=Vazirmatn:wght@300;500;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><div class="cube-load"><i></i><i></i><i></i><i></i><i></i><i></i></div><p>در حال همگام‌سازی با انیمَس... <b id="pct">0</b>٪</p><div class="bar"><u></u></div><button id="enter" class="btn">ورود با موزیک 🔊</button></div>
+<canvas id="fx"></canvas>
+<div class="cursor" id="cursor"></div>
+<div class="progress" id="progress"></div>
+<div class="vision-overlay"></div>
+<div class="flylogo" id="flylogo"><img src="logo.jpg" alt="Assassin's Creed III"></div>
+
+<header id="nav">
+  <a class="brand" href="#hero">AC<span>III</span></a>
+  <nav id="menu"><a href="#hero">خانه</a><a href="#world">دنیا</a><a href="#story">داستان</a><a href="#arsenal">ساز و برگ</a><a href="#creed">آیین</a><a href="#battle">نبرد</a></nav>
+  <div class="tools"><button id="music" title="موزیک">🔇</button><button id="eagle">👁 دید عقاب</button></div>
+  <button id="burger" aria-label="menu"><i></i><i></i><i></i></button>
+</header>
+
+<section id="hero" class="stage">
+  <div class="layer" data-depth="-60"><div class="hero-bg" style="background-image:url(hero.jpg)"></div></div>
+  <div class="hero-shade"></div>
+  <div class="layer ring-wrap" data-depth="20"><div class="ring" id="ring"></div></div>
+  <div class="layer hero-text" data-depth="90">
+    <p class="kicker">۱۷۷۵ — ۱۷۸۳ &nbsp;•&nbsp; انقلاب آمریکا</p>
+    <h1 class="glitch" data-text="ASSASSIN'S CREED">ASSASSIN'S CREED</h1>
+    <h2>III</h2>
+    <p class="tag">«هیچ چیز حقیقت ندارد؛ همه چیز مجاز است»</p>
+    <div class="cta"><a href="#story" class="btn">شروع داستان</a><button class="btn ghost" id="leap">پرش ایمان</button></div>
+  </div>
+  <div class="scroll">▼</div>
+</section>
+
+<section id="world" class="sec">
+  <h3 class="title r3d">دنیای <span>انقلاب</span></h3>
+  <div class="stats">
+    <div class="stat r3d"><b data-n="1775">0</b><span>آغاز جنگ</span></div>
+    <div class="stat r3d"><b data-n="3">0</b><span>شهر بزرگ: بوستون، نیویورک و مرز</span></div>
+    <div class="stat r3d"><b data-n="12">0</b><span>سکانس اصلی داستان</span></div>
+    <div class="stat r3d"><b data-n="100">0</b><span>٪ آزادی</span></div>
+  </div>
+  <p class="lead r3d">در سرزمینی پوشیده از برف و جنگل، میان سرخ‌پوشان بریتانیا و میهن‌پرستان، جنگی پنهان‌تر در جریان است: نبرد قدیمی اساسین‌ها و تمپلارها. و در مرکز آن، پسری از دو جهان.</p>
+</section>
+
+<section id="story">
+  <div class="sticky">
+    <h3 class="title">داستان <span>کامل</span></h3>
+    <p class="hint">اسکرول کن؛ استوانه داستان می‌چرخد</p>
+    <div class="cyl-scene"><div class="cyl" id="cyl"></div></div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section id="arsenal" class="sec">
+  <h3 class="title r3d">ساز و <span>برگ</span></h3>
+  <p class="hint">روی کارت‌ها بروید یا بزنید تا بچرخند</p>
+  <div class="cards">
+    <div class="flip r3d"><div class="face front"><div class="ico">🪓</div><h4>تبرزین</h4></div><div class="face back"><p>یادگار قبیله؛ سلاح اصلی کانر برای نبردهای نزدیک و بی‌رحم.</p></div></div>
+    <div class="flip r3d"><div class="face front"><div class="ico">🗡</div><h4>تیغ پنهان</h4></div><div class="face back"><p>نماد اساسین‌ها؛ مرگی بی‌صدا که از آستین بیرون می‌آید.</p></div></div>
+    <div class="flip r3d"><div class="face front"><div class="ico">🔫</div><h4>تپانچه</h4></div><div class="face back"><p>برای لحظه‌ای که سکوت دیگر کافی نیست.</p></div></div>
+    <div class="flip r3d"><div class="face front"><div class="ico">🏹</div><h4>کمان و تیر</h4></div><div class="face back"><p>شکارچی جنگل؛ مرگ از فاصله‌ای که کسی انتظارش را ندارد.</p></div></div>
+    <div class="flip r3d"><div class="face front"><div class="ico">⛵</div><h4>ناوگان دریایی</h4></div><div class="face back"><p>فرماندهی کشتی «آکیلاس» در نبردهای دریایی طوفانی.</p></div></div>
+    <div class="flip r3d"><div class="face front"><div class="ico">🦅</div><h4>دید عقاب</h4></div><div class="face back"><p>دنیا را ببین؛ دوست، دشمن و هدف را تشخیص بده.</p></div></div>
+  </div>
+</section>
+
+<section id="creed" class="sec">
+  <h3 class="title r3d">سه اصل <span>آیین</span></h3>
+  <div class="rules">
+    <div class="rule r3d"><div class="cube"><b class="f1">I</b><b class="f2">I</b><b class="f3">I</b><b class="f4">I</b><b class="f5"></b><b class="f6"></b></div><p>تیغت را از جسم بی‌گناه دور نگه دار.</p></div>
+    <div class="rule r3d"><div class="cube"><b class="f1">II</b><b class="f2">II</b><b class="f3">II</b><b class="f4">II</b><b class="f5"></b><b class="f6"></b></div><p>در میان جمعیت پنهان شو؛ تو نامرئی هستی.</p></div>
+    <div class="rule r3d"><div class="cube"><b class="f1">III</b><b class="f2">III</b><b class="f3">III</b><b class="f4">III</b><b class="f5"></b><b class="f6"></b></div><p>هرگز آیین را به خطر نینداز.</p></div>
+  </div>
+</section>
+
+<section id="battle" class="stage">
+  <div class="plane" id="plane">
+    <div class="plane-img" style="background-image:url(battle.jpg)"></div>
+    <div class="shard s1"></div><div class="shard s2"></div><div class="shard s3"></div>
+    <div class="battle-text">
+      <h3>برف می‌بارد. خون می‌ماند.</h3>
+      <p>هر نبرد، قدمی به سوی آزادی.</p>
+      <button class="btn" id="shake">ضربه نهایی ⚔</button>
+    </div>
+  </div>
+  <div class="slash" id="slash"></div>
+</section>
+
+<footer>
+  <img src="logo.jpg" alt="">
+  <p>@کلیه حقوق این سایت متعلق به تیم برنامه نویسی DinoWeb می‌باشد.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
